@@ -9,6 +9,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1&pause=1000&color=3FB950&center=true&vCenter=true&width=400&height=40&lines=/*+Main+Skills+*/" alt="/* Main Skills */"/>
   <br>
+  <br>
   <img width="64" src="https://cdn.simpleicons.org/c/4F97EC" alt="C"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img width="64" src="https://cdn.simpleicons.org/cplusplus/4F97EC" alt="C++"/>&nbsp;&nbsp;&nbsp;&nbsp;
   <img width="64" src="https://cdn.simpleicons.org/javascript/4F97EC" alt="JavaScript"/>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -21,8 +22,8 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1&pause=1000&color=3FB950&center=true&vCenter=true&width=400&height=40&lines=/*+Stats+*/" alt="/* Stats */"/>
   <br>
-  <img height="155" src="https://github-stats-extended.vercel.app/api?username=gustavo-schmitz-dev&show_icons=true&hide_border=true&title_color=4F97EC&icon_color=4F97EC&text_color=c9d1d9&bg_color=0d1117" alt="Gustavo Schmitz GitHub stats"/>
-  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gustavo-schmitz-dev&layout=compact&hide_border=true&title_color=4F97EC&text_color=c9d1d9&bg_color=0d1117" alt="Most Used Languages"/>
+  <img height="210" src="https://github-stats-extended.vercel.app/api?username=gustavo-schmitz-dev&show_icons=true&hide_border=true&title_color=4F97EC&icon_color=4F97EC&text_color=c9d1d9&bg_color=0d1117" alt="Gustavo Schmitz GitHub stats"/>
+  <img height="210" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gustavo-schmitz-dev&layout=compact&hide_border=true&title_color=4F97EC&text_color=c9d1d9&bg_color=0d1117" alt="Most Used Languages"/>
 </div>
 
 <br>
